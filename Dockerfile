@@ -6,7 +6,7 @@ FROM node:22-bookworm-slim
 
 ENV PNPM_HOME=/pnpm
 ENV PATH=$PNPM_HOME:$PATH
-RUN corepack enable && corepack prepare pnpm@12.4.1 --activate
+RUN corepack enable && corepack prepare pnpm@12.29.0 --activate
 
 RUN apt-get update \
   && apt-get install -y --no-install-recommends \

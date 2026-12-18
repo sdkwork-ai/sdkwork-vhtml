@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "license": "MIT",
-  "packageManager": "pnpm@12.4.1",
+  "packageManager": "pnpm@12.29.0",
   "engines": {
     "node": ">=22.18.0"
   },
@@ -42,11 +42,5 @@
     "ajv-formats": "^3.0.1",
     "fflate": "0.8.3",
     "typescript": "5.8"
-  },
-  "pnpm": {
-    "overrides": {
-      "react": "19.3.1",
-      "react-dom": "19.3.1"
-    }
   }
 }
