@@ -56,3 +56,8 @@ examples/**/*.autosave
 *.pfx
 *.keystore
 secrets/
+
+# IDE and package-manager local state
+.idea/
+.vscode/
+.pnpm-store/
