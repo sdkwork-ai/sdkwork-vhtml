@@ -1,8 +1,12 @@
-# CODEX.md
+# Codex Entry
 
-Codex compatibility shim. The authoritative agent entrypoint for this
-repository is [AGENTS.md](AGENTS.md) — read and follow it, including its
-relative `../sdkwork-specs/` standards index and the `.sdkwork/` skill
-routing for VHTML video production.
+This file is a compatibility shim for Codex. The authoritative SDKWork agent entrypoint is `AGENTS.md`.
 
-This file must not contain a divergent rule body.
+Read in this order:
+
+1. `AGENTS.md`
+2. `../sdkwork-specs/SOUL.md`
+3. `../sdkwork-specs/AGENTS_SPEC.md`
+4. Task-specific files from `../sdkwork-specs/README.md`
+
+Do not duplicate or override SDKWork rules here.
