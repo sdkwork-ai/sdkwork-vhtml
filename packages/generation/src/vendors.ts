@@ -15,6 +15,7 @@
  */
 
 import type { GenerationKind } from '@sdkwork/vhtml-core/model';
+import { MODEL_GATEWAY_ENDPOINTS } from './generated/modelGatewayEndpoints.ts';
 
 export interface VendorParamMapping {
   /** Vendor API parameter name. */
@@ -168,7 +169,7 @@ export const VENDOR_CATALOG: VendorProfile[] = [
   {
     id: 'wan',
     label: 'Wan (Alibaba)',
-    docs: 'https://www.alibabacloud.com/help/en/model-studio/text-to-video-api-reference',
+    docs: MODEL_GATEWAY_ENDPOINTS.DASHSCOPE_VIDEO_API_REFERENCE_URL,
     kinds: ['video', 'speech', 'image'],
     modes: ['t2v', 'i2v', 'r2v', 'keyframes (first/last)', 'speak/lipsync', 'extend', 'native audio'],
     mapping: [
@@ -380,7 +381,7 @@ export const VENDOR_CATALOG: VendorProfile[] = [
   {
     id: 'qwen-image',
     label: 'Qwen/Wanxiang image (Alibaba)',
-    docs: 'https://www.alibabacloud.com/help/en/model-studio/text-to-image-api-reference',
+    docs: MODEL_GATEWAY_ENDPOINTS.DASHSCOPE_IMAGE_API_REFERENCE_URL,
     kinds: ['image', 'edit'],
     modes: ['t2i', 'i2i', 'text rendering'],
     mapping: [
